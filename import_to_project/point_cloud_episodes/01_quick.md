@@ -23,7 +23,7 @@ When uploading to an existing project, Supervisely will automatically validate a
 <span> | </span>
 <a href="https://docs.supervisely.com/import-and-export/import/supported-annotation-formats/pointcloud_episodes/seyond_pcap" data-modal-href="https://raw.githubusercontent.com/supervisely-ecosystem/import-wizard-docs/master/converter_docs/point_cloud_episodes/seyond_pcap.md" data-key="sly-open-modal" data-modal-event="open-md-modal" >Seyond lidar .pcap</a>
 <span> | </span>
-<a href="https://docs.supervisely.com/data-organization/import/import/supported-formats-pointcloud-episodes/multi_lidar" data-modal-href="https://raw.githubusercontent.com/supervisely-ecosystem/import-wizard-docs/master/converter_docs/point_cloud_episodes/multi_lidar.md" data-key="sly-open-modal" data-modal-event="open-md-modal" >Multi-lidar recording</a>
+<a href="https://docs.supervisely.com/import-and-export/import/supported-annotation-formats/pointcloud_episodes/multi_lidar" data-modal-href="https://raw.githubusercontent.com/supervisely-ecosystem/import-wizard-docs/master/converter_docs/point_cloud_episodes/multi_lidar.md" data-key="sly-open-modal" data-modal-event="open-md-modal" >Multi-lidar recording</a>
 </span>
 
 <div class="entity-size-limits-row"></div><div></div>

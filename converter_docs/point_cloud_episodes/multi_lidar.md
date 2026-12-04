@@ -117,6 +117,6 @@ All optional, in `import_options`. Unknown keys or wrong types are refused with 
 
 # Useful links
 
-- <a href="https://docs.supervisely.com/data-organization/import/import/supported-formats-pointcloud-episodes/multi_lidar" target="_blank">[Supervisely Docs] Multi-lidar recording format</a>
-- <a href="https://docs.supervisely.com/use-cases/multi-lidar-fusion" target="_blank">[Supervisely Docs] Multi-lidar fusion</a>
+- <a href="https://docs.supervisely.com/import-and-export/import/supported-annotation-formats/pointcloud_episodes/multi_lidar" target="_blank">[Supervisely Docs] Multi-lidar recording format</a>
+- <a href="https://docs.supervisely.com/use-cases/automotive/multi-lidar-fusion" target="_blank">[Supervisely Docs] Multi-lidar fusion</a>
 - <a href="https://ecosystem.supervisely.com/apps/main-import" target="_blank">[Supervisely Ecosystem] Auto Import</a>
