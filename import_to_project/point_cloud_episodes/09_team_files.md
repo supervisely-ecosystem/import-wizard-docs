@@ -13,7 +13,7 @@ When uploading to an existing project, Supervisely will automatically validate a
 
 <div style="display: grid; grid-template-columns: auto 1fr; grid-column-gap: 5px; grid-row-gap: 10px; grid-auto-rows: auto;">
   <b style="font-weight: 600; flex: none;" class="mr5">Point clouds format:</b>
-  <span><code>.pcd</code>, <code>.pcap</code></span>
+  <span><code>.pcd</code>, <code>.pcap</code>, <code>.parquet</code></span>
 
 <b style="font-weight: 600; flex: none;" class="mr5">Annotation formats:</b>
 <span>
@@ -24,6 +24,8 @@ When uploading to an existing project, Supervisely will automatically validate a
 <a href="https://docs.supervisely.com/import-and-export/import/supported-annotation-formats/pointcloud_episodes/nuscenes" data-modal-href="https://raw.githubusercontent.com/supervisely-ecosystem/import-wizard-docs/master/converter_docs/point_cloud_episodes/nuscenes.md" data-key="sly-open-modal" data-modal-event="open-md-modal" >KITTI-360 format</a>
 <span> | </span>
 <a href="https://docs.supervisely.com/import-and-export/import/supported-annotation-formats/pointcloud_episodes/seyond_pcap" data-modal-href="https://raw.githubusercontent.com/supervisely-ecosystem/import-wizard-docs/master/converter_docs/point_cloud_episodes/seyond_pcap.md" data-key="sly-open-modal" data-modal-event="open-md-modal" >Seyond lidar .pcap</a>
+<span> | </span>
+<a href="https://docs.supervisely.com/data-organization/import/import/supported-formats-pointcloud-episodes/multi_lidar" data-modal-href="https://raw.githubusercontent.com/supervisely-ecosystem/import-wizard-docs/master/converter_docs/point_cloud_episodes/multi_lidar.md" data-key="sly-open-modal" data-modal-event="open-md-modal" >Multi-lidar recording</a>
 </span>
 </span>
 
